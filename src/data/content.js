@@ -21,7 +21,7 @@ export const SOCIAL_LINKS = [
   { label: 'GitHub', href: 'https://github.com/ganeshbk11' },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/ganeshkallure' },
   { label: 'X', href: 'https://x.com/GaneshKallure1' },
-  { label: 'LeetCode', href: 'https://leetcode.com/u/ganeshleetcode' },
+  { label: 'LeetCode', href: 'https://leetcode.com/u/ganesh_kallure01/' },
   // TODO: add your Medium username URL when ready
   { label: 'Medium', href: 'https://medium.com' },
 ];
@@ -165,7 +165,7 @@ export const CONTACT = {
     { label: 'GitHub', url: 'https://github.com/ganeshbk11' },
     { label: 'LinkedIn', url: 'https://linkedin.com/in/ganeshkallure' },
     { label: 'X', url: 'https://x.com/GaneshKallure1' },
-    { label: 'LeetCode', url: '' },
+    { label: 'LeetCode', url: 'https://leetcode.com/u/ganesh_kallure01/' },
     { label: 'Medium', url: '' },
   ],
 };
